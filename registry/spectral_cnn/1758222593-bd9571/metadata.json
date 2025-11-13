@@ -1,0 +1,20 @@
+{
+  "name": "spectral_cnn",
+  "version": "1758222593-bd9571",
+  "artifacts": {
+    "model": "artifacts\\spectral_cnn_1758222593-bd9571.keras"
+  },
+  "metrics": {
+    "dummy_loss": 0.0
+  },
+  "tags": {},
+  "params": {},
+  "registered_at": "2025-09-18T19:09:53Z",
+  "calibrator": {
+    "type": "TemperatureScaler",
+    "temperature": 0.05
+  },
+  "artifact_hashes": {
+    "model": "3d3aa8d8153c434064608debdbdc4d7cda6d801e2e55fef921a6fc3e26b507b0"
+  }
+}
